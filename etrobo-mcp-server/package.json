@@ -1,0 +1,24 @@
+{
+  "name": "etrobo-mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only MCP server for ETROBO logs, telemetry and config diagnostics",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/server.ts",
+    "dev:http": "ETROBO_MCP_TRANSPORT=http tsx src/server.ts",
+    "start": "node dist/server.js",
+    "start:http": "ETROBO_MCP_TRANSPORT=http node dist/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "yaml": "^2.8.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.3",
+    "@types/node": "^22.15.17"
+  }
+}
